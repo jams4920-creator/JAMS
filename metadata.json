@@ -1,0 +1,6 @@
+{
+  "name": "Aether",
+  "description": "Estudio de temas para Android con packs completos, iconos personalizables, relojes, tipografías, fondos animados y arte en alta resolución.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
