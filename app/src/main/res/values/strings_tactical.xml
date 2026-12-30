@@ -1,0 +1,101 @@
+<resources>
+    <!-- Sectores y clima -->
+    <string name="sector_urbano">Centro Urbano</string>
+    <string name="sector_carretero">Corredor Periférico</string>
+    <string name="sector_industrial">Zona Industrial</string>
+    <string name="sector_eventos">Estadio / Eventos</string>
+    <string name="weather_clear">Despejado</string>
+    <string name="weather_rain">Lluvia</string>
+    <string name="weather_fog">Neblina</string>
+    <string name="weather_glare">Deslumbramiento</string>
+
+    <!-- Roles de escuadrón (coordinación táctica) -->
+    <string name="role_interceptor">Interceptor</string>
+    <string name="role_interceptor_bonus">-25% desgaste llantas · +15% PIT</string>
+    <string name="role_perimetro">Perímetro</string>
+    <string name="role_perimetro_bonus">+20% confianza · menos riesgo emboscada</string>
+    <string name="role_comunicacion">Comunicación</string>
+    <string name="role_comunicacion_bonus">-30% saturación radio · apoyo rápido</string>
+    <string name="role_evidencia">Evidencia</string>
+    <string name="role_evidencia_bonus">+40% linterna escena · actas precisas</string>
+
+    <!-- Editor de unidad -->
+    <string name="livery_clasica">Clásica B/N</string>
+    <string name="livery_azul">Azul Urbano</string>
+    <string name="livery_sigilo">Gris Sigilo</string>
+    <string name="livery_arena">Arena Op.</string>
+    <string name="pattern_clasico">Alterno</string>
+    <string name="pattern_barrido">Barrido</string>
+    <string name="pattern_doble">Pulso 2x</string>
+    <string name="pattern_sigilo">Sigilo</string>
+    <string name="bumper_estandar">Estándar</string>
+    <string name="bumper_reforzada">Reforzada</string>
+    <string name="bumper_tactica">Táctica</string>
+
+    <!-- Turno 24x24 / Despacho MDT -->
+    <string name="action_dispatch">TURNO 24x24</string>
+    <string name="action_quick_chase">Patrulla rápida</string>
+    <string name="action_cases">Expedientes</string>
+    <string name="dispatch_title">MDT · Turno %1$d</string>
+    <string name="dispatch_subtitle">Radio, sectores, apoyo y mantenimiento</string>
+    <string name="dispatch_fatigue">Fatiga</string>
+    <string name="dispatch_radio_load">Canal</string>
+    <string name="dispatch_audit">Auditoría</string>
+    <string name="dispatch_trust">Confianza %1$d%%</string>
+    <string name="dispatch_calls_header">Llamadas en cola</string>
+    <string name="dispatch_support_header">Unidades de apoyo</string>
+    <string name="dispatch_role_header">Rol táctico activo</string>
+    <string name="dispatch_telemetry_header">Estado de unidad</string>
+    <string name="dispatch_pit_stop">Mantenimiento / Repostar (15)</string>
+    <string name="dispatch_next_shift">Cerrar turno y descansar</string>
+    <string name="dispatch_patrol_sector">Patrullar sector</string>
+    <string name="dispatch_cabin_audio">Cabina</string>
+    <string name="dispatch_outside_audio">Exterior</string>
+    <string name="dispatch_respond">Atender</string>
+    <string name="dispatch_all_clear">Turno al día. Patrulla un sector o inicia nuevo turno.</string>
+
+    <!-- Telemetría de unidad -->
+    <string name="tel_fuel">COMB</string>
+    <string name="tel_tires">LLAN</string>
+    <string name="tel_radiator">RAD</string>
+    <string name="tel_alternator">ALT</string>
+    <string name="tel_lightbar">TOR</string>
+
+    <!-- Encuentro: protocolo, escena, acta -->
+    <string name="enc_step_verify">1 · Verificar información</string>
+    <string name="enc_step_protocol">2 · Protocolo y desescalada</string>
+    <string name="enc_step_scene">3 · Inspección sin rayos X</string>
+    <string name="enc_step_report">4 · Acta de intervención</string>
+    <string name="enc_verify_btn">Verificar antes de entrar</string>
+    <string name="enc_skip_verify_btn">Entrar directo sin verificar</string>
+    <string name="enc_scene_hint">Arrastra la linterna táctica para descubrir y fotografiar indicios reales.</string>
+    <string name="enc_scene_found">%1$d indicios fotografiados</string>
+    <string name="enc_scene_continue">Llenar acta rápida</string>
+    <string name="enc_report_submit">Firmar y enviar al fiscal</string>
+    <string name="enc_outcome_approved">Acta validada por fiscalía</string>
+    <string name="enc_outcome_rejected">Acta observada por imprecisión</string>
+    <string name="enc_launch_chase">Iniciar intercepción</string>
+    <string name="enc_return_mdt">Volver a despacho</string>
+
+    <!-- Casos fríos -->
+    <string name="cases_title">Expedientes y Casos Fríos</string>
+    <string name="cases_subtitle">Conecta pistas entre turnos para desarticular redes</string>
+    <string name="cases_leads_progress">%1$d / %2$d pistas vinculadas</string>
+
+    <!-- Personalización en garaje -->
+    <string name="custom_title">Cromática y Cabina</string>
+    <string name="custom_livery">Cromática</string>
+    <string name="custom_pattern">Torreta LED</string>
+    <string name="custom_bumper">Defensa frontal</string>
+    <string name="custom_cabin">Equipamiento de cabina</string>
+    <string name="custom_mdt">Terminal MDT</string>
+    <string name="custom_bodycam">Cámara corporal</string>
+    <string name="custom_dual_radio">Radio doble</string>
+
+    <!-- Toast mensajes tácticos -->
+    <string name="toast_unit_serviced">Unidad reparada y tanque lleno</string>
+    <string name="toast_shift_rested">Turno %1$d iniciado · fatiga recuperada</string>
+    <string name="toast_support_dispatched">%1$s en camino al sector</string>
+    <string name="toast_radio_saturated">Canal de radio saturado; espera o cambia a Comunicación</string>
+    <string name="toast_clue_tagged">Indicio fotografiado: %1$s</string>
+</resources>

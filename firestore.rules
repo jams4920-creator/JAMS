@@ -1,0 +1,227 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function isNonEmptyString(value, maxLen) {
+      return value is string && value.size() >= 1 && value.size() <= maxLen;
+    }
+
+    function isTimestampNotFuture(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidSavedTheme(data) {
+      let requiredKeys = [
+        'name',
+        'paletteId',
+        'darkMode',
+        'iconStyle',
+        'iconPackId',
+        'cornerStyle',
+        'fontStyle',
+        'clockStyle',
+        'wallpaperSource',
+        'artWallpaperId',
+        'sceneId',
+        'speed',
+        'intensity',
+        'glow',
+        'touchEnabled',
+        'parallaxEnabled',
+        'vignetteEnabled',
+        'particlesEnabled',
+        'createdAt',
+        'updatedAt'
+      ];
+      let allowedKeys = [
+        'name',
+        'paletteId',
+        'darkMode',
+        'iconStyle',
+        'iconPackId',
+        'cornerStyle',
+        'fontStyle',
+        'clockStyle',
+        'wallpaperSource',
+        'artWallpaperId',
+        'sceneId',
+        'speed',
+        'intensity',
+        'glow',
+        'touchEnabled',
+        'parallaxEnabled',
+        'vignetteEnabled',
+        'particlesEnabled',
+        'touchEffectStyle',
+        'atmosphereEnabled',
+        'scanlinesEnabled',
+        'ambientDustEnabled',
+        'batteryReactiveEnabled',
+        'dayNightAutoEnabled',
+        'createdAt',
+        'updatedAt'
+      ];
+      return data.keys().hasAll(requiredKeys) &&
+        data.keys().hasOnly(allowedKeys) &&
+        isNonEmptyString(data.name, 80) &&
+        isNonEmptyString(data.paletteId, 40) &&
+        data.darkMode is bool &&
+        isNonEmptyString(data.iconStyle, 24) &&
+        isNonEmptyString(data.iconPackId, 30) &&
+        isNonEmptyString(data.cornerStyle, 24) &&
+        isNonEmptyString(data.fontStyle, 24) &&
+        isNonEmptyString(data.clockStyle, 24) &&
+        data.wallpaperSource in ['STATIC_ART', 'LIVE_SCENE', 'USER_PHOTO'] &&
+        isNonEmptyString(data.artWallpaperId, 40) &&
+        isNonEmptyString(data.sceneId, 40) &&
+        data.speed is number && data.speed >= 0.2 && data.speed <= 2.5 &&
+        data.intensity is number && data.intensity >= 0.0 && data.intensity <= 1.0 &&
+        data.glow is number && data.glow >= 0.0 && data.glow <= 1.0 &&
+        data.touchEnabled is bool &&
+        data.parallaxEnabled is bool &&
+        data.vignetteEnabled is bool &&
+        data.particlesEnabled is bool &&
+        (!('touchEffectStyle' in data) || data.touchEffectStyle in ['ripple', 'shockwave', 'starburst', 'gravity']) &&
+        (!('atmosphereEnabled' in data) || data.atmosphereEnabled is bool) &&
+        (!('scanlinesEnabled' in data) || data.scanlinesEnabled is bool) &&
+        (!('ambientDustEnabled' in data) || data.ambientDustEnabled is bool) &&
+        (!('batteryReactiveEnabled' in data) || data.batteryReactiveEnabled is bool) &&
+        (!('dayNightAutoEnabled' in data) || data.dayNightAutoEnabled is bool) &&
+        isTimestampNotFuture(data.createdAt) &&
+        isTimestampNotFuture(data.updatedAt);
+    }
+
+    function isValidFavoriteTheme(data, themeId) {
+      return data.keys().hasAll(['themeId', 'createdAt']) &&
+        data.keys().hasOnly(['themeId', 'createdAt']) &&
+        data.themeId == themeId &&
+        isNonEmptyString(data.themeId, 80) &&
+        isTimestampNotFuture(data.createdAt);
+    }
+
+    function isValidUserSettings(data) {
+      let requiredKeys = [
+        'soundEnabled',
+        'soundPack',
+        'soundVolume',
+        'hapticsEnabled',
+        'animationsEnabled',
+        'liveFpsCap',
+        'parallaxSensitivity',
+        'followSystemDark',
+        'clock24Hour',
+        'highContrastBorders',
+        'updatedAt'
+      ];
+      let allowedKeys = [
+        'soundEnabled',
+        'soundPack',
+        'soundVolume',
+        'hapticsEnabled',
+        'animationsEnabled',
+        'liveFpsCap',
+        'parallaxSensitivity',
+        'followSystemDark',
+        'clock24Hour',
+        'highContrastBorders',
+        'amoledBlack',
+        'screenTouchEffect',
+        'ambientScreenEffect',
+        'screenEffectIntensity',
+        'updatedAt'
+      ];
+      return data.keys().hasAll(requiredKeys) &&
+        data.keys().hasOnly(allowedKeys) &&
+        data.soundEnabled is bool &&
+        data.soundPack in ['CRYSTAL', 'ORGANIC', 'CYBER', 'ZEN', 'RETRO', 'WATER', 'COSMIC', 'URBAN', 'FIRE', 'ARCADE', 'SILENT'] &&
+        data.soundVolume is number && data.soundVolume >= 0.0 && data.soundVolume <= 1.0 &&
+        data.hapticsEnabled is bool &&
+        data.animationsEnabled is bool &&
+        data.liveFpsCap is int && data.liveFpsCap in [30, 60] &&
+        data.parallaxSensitivity is number && data.parallaxSensitivity >= 0.3 && data.parallaxSensitivity <= 2.0 &&
+        data.followSystemDark is bool &&
+        data.clock24Hour is bool &&
+        data.highContrastBorders is bool &&
+        (!('amoledBlack' in data) || data.amoledBlack is bool) &&
+        (!('screenTouchEffect' in data) || data.screenTouchEffect in ['NEON_SPARKS', 'SHOCKWAVE', 'STARBURST', 'FIRE_BURST', 'RIPPLE_GLOW', 'LASER_PULSE', 'NONE']) &&
+        (!('ambientScreenEffect' in data) || data.ambientScreenEffect in ['NEON_DUST', 'FALLING_EMBERS', 'MATRIX_RAIN', 'AURORA_BORDERS', 'SCANLINES_CRT', 'STARFIELD', 'NONE']) &&
+        (!('screenEffectIntensity' in data) || (data.screenEffectIntensity is number && data.screenEffectIntensity >= 0.2 && data.screenEffectIntensity <= 1.0)) &&
+        isTimestampNotFuture(data.updatedAt);
+    }
+
+    match /users/{userId}/themes/{themeId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(themeId);
+      allow create: if isOwner(userId) &&
+        isValidId(themeId) &&
+        isValidSavedTheme(request.resource.data);
+      allow update: if isOwner(userId) &&
+        isValidId(themeId) &&
+        isValidSavedTheme(request.resource.data) &&
+        request.resource.data.createdAt == resource.data.createdAt &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'name',
+          'paletteId',
+          'darkMode',
+          'iconStyle',
+          'iconPackId',
+          'cornerStyle',
+          'fontStyle',
+          'clockStyle',
+          'wallpaperSource',
+          'artWallpaperId',
+          'sceneId',
+          'speed',
+          'intensity',
+          'glow',
+          'touchEnabled',
+          'parallaxEnabled',
+          'vignetteEnabled',
+          'particlesEnabled',
+          'touchEffectStyle',
+          'atmosphereEnabled',
+          'scanlinesEnabled',
+          'ambientDustEnabled',
+          'batteryReactiveEnabled',
+          'dayNightAutoEnabled',
+          'updatedAt'
+        ]);
+      allow delete: if isOwner(userId) && isValidId(themeId);
+    }
+
+    match /users/{userId}/favorites/{themeId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(themeId);
+      allow create: if isOwner(userId) &&
+        isValidId(themeId) &&
+        isValidFavoriteTheme(request.resource.data, themeId);
+      allow update: if false;
+      allow delete: if isOwner(userId) && isValidId(themeId);
+    }
+
+    match /users/{userId}/settings/{docId} {
+      allow get: if isOwner(userId) && docId == 'preferences';
+      allow list: if false;
+      allow create, update: if isOwner(userId) &&
+        docId == 'preferences' &&
+        isValidUserSettings(request.resource.data);
+      allow delete: if isOwner(userId) && docId == 'preferences';
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Aether"
+rootProject.name = "Alba Reloj"
 
 include(":app")

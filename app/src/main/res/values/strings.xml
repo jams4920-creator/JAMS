@@ -1,314 +1,207 @@
 <resources>
-    <string name="app_name">Aether</string>
-    <string name="wallpaper_service_label">Aether Live</string>
-    <string name="wallpaper_description">Temas completos y fondos animados interactivos con paletas, iconos, relojes y paralaje en tiempo real.</string>
+    <string name="app_name">Alba Reloj</string>
+    <string name="app_tagline">Precisión, calma y despertar</string>
 
-    <!-- Navegación principal -->
-    <string name="nav_themes">Temas</string>
-    <string name="nav_studio">Estudio</string>
-    <string name="nav_wallpapers">Fondos</string>
-    <string name="nav_saved">Guardados</string>
+    <!-- Navegación -->
+    <string name="nav_clock">Reloj</string>
+    <string name="nav_alarms">Alarmas</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_sounds">Sonidos</string>
 
-    <!-- General / Acciones -->
-    <string name="action_back">Volver</string>
+    <!-- Reloj -->
+    <string name="clock_title">Reloj</string>
+    <string name="clock_mode_analog">Analógico</string>
+    <string name="clock_mode_digital">Digital</string>
+    <string name="clock_next_alarm">Próxima alarma</string>
+    <string name="clock_no_alarm">Sin alarmas activas</string>
+    <string name="clock_world_title">Relojes mundiales</string>
+    <string name="clock_add_city">Añadir ciudad</string>
+    <string name="clock_timer">Temporizador</string>
+    <string name="clock_stopwatch">Cronómetro</string>
+    <string name="clock_local_time">Hora local</string>
+    <string name="clock_day_indicator">Día</string>
+    <string name="clock_night_indicator">Noche</string>
+    <string name="clock_same_day">Hoy</string>
+    <string name="clock_next_day">Mañana</string>
+    <string name="clock_prev_day">Ayer</string>
+    <string name="clock_search_city">Buscar ciudad o país…</string>
+    <string name="clock_faces_title">Carátulas</string>
+    <string name="clock_faces_subtitle">Elige el estilo de tu reloj principal</string>
+    <string name="clock_faces_see_all">Ver todas</string>
+    <string name="clock_day_progress">Progreso del día</string>
+
+    <!-- Temporizador / Cronómetro -->
+    <string name="timer_title">Temporizador</string>
+    <string name="timer_start">Iniciar</string>
+    <string name="timer_pause">Pausar</string>
+    <string name="timer_resume">Reanudar</string>
+    <string name="timer_reset">Reiniciar</string>
+    <string name="timer_finished">¡Tiempo cumplido!</string>
+    <string name="stopwatch_title">Cronómetro</string>
+    <string name="stopwatch_lap">Vuelta</string>
+    <string name="stopwatch_laps">Vueltas registradas</string>
+
+    <!-- Alarmas -->
+    <string name="alarms_title">Alarmas</string>
+    <string name="alarms_new">Nueva alarma</string>
+    <string name="alarms_edit">Editar alarma</string>
+    <string name="alarms_empty_title">Un despertar tranquilo te espera</string>
+    <string name="alarms_empty_subtitle">Crea tu primera alarma o elige un acceso rápido abajo.</string>
+    <string name="alarms_quick_presets">Accesos rápidos</string>
+    <string name="alarms_label_hint">Etiqueta (ej. Despertar, Gimnasio)</string>
+    <string name="alarms_label_default">Alarma</string>
+    <string name="alarms_repeat">Repetir</string>
+    <string name="alarms_once">Una vez</string>
+    <string name="alarms_every_day">Todos los días</string>
+    <string name="alarms_weekdays">Lun–Vie</string>
+    <string name="alarms_weekends">Fin de sem.</string>
+    <string name="alarms_sound">Sonido de alarma</string>
+    <string name="alarms_vibrate">Vibración</string>
+    <string name="alarms_gentle_wake">Despertar progresivo</string>
+    <string name="alarms_gentle_wake_desc">El volumen sube suavemente durante 25 s</string>
+    <string name="alarms_snooze_duration">Posponer</string>
+    <string name="alarms_color_tag">Acento visual</string>
+    <string name="alarms_save">Guardar alarma</string>
+    <string name="alarms_delete">Eliminar</string>
+    <string name="alarms_test">Probar</string>
+    <string name="alarms_test_desc">Simula la pantalla y el sonido real ahora</string>
+    <string name="alarms_permission_notif">Activa las notificaciones para recibir alertas de alarma.</string>
+    <string name="alarms_permission_exact">Habilita alarmas exactas para despertar puntual.</string>
+    <string name="alarms_enable">Activar</string>
+    <string name="alarms_min_short">%1$d min</string>
+    <string name="alarms_active_count">%1$d activas</string>
+    <string name="alarms_none_active">Ninguna activa</string>
+    <string name="alarms_snoozed">Pospuesta</string>
+
+    <!-- Pantalla de alarma sonando -->
+    <string name="ringing_snooze">Posponer %1$d min</string>
+    <string name="ringing_dismiss">Descartar</string>
+    <string name="ringing_label_fallback">¡Hora de despertar!</string>
+    <string name="ringing_now">Sonando ahora</string>
+
+    <!-- Calendario -->
+    <string name="calendar_title">Calendario</string>
+    <string name="calendar_today">Hoy</string>
+    <string name="calendar_new_event">Nuevo evento</string>
+    <string name="calendar_edit_event">Editar evento</string>
+    <string name="calendar_agenda_empty">Día despejado</string>
+    <string name="calendar_agenda_empty_desc">No hay eventos ni alarmas para esta fecha.</string>
+    <string name="calendar_event_title_hint">Título del evento</string>
+    <string name="calendar_event_notes_hint">Notas opcionales</string>
+    <string name="calendar_all_day">Todo el día</string>
+    <string name="calendar_time">Hora</string>
+    <string name="calendar_category">Categoría</string>
+    <string name="calendar_reminder">Recordatorio con alarma</string>
+    <string name="calendar_reminder_none">Sin aviso</string>
+    <string name="calendar_reminder_at">A la hora</string>
+    <string name="calendar_reminder_10">10 min antes</string>
+    <string name="calendar_reminder_30">30 min antes</string>
+    <string name="calendar_reminder_60">1 hora antes</string>
+    <string name="calendar_reminder_day">1 día antes</string>
+    <string name="calendar_cat_work">Trabajo</string>
+    <string name="calendar_cat_personal">Personal</string>
+    <string name="calendar_cat_health">Salud</string>
+    <string name="calendar_cat_birthday">Celebración</string>
+    <string name="calendar_cat_travel">Viaje</string>
+    <string name="calendar_alarms_on_day">Alarmas programadas este día</string>
+    <string name="calendar_events_on_day">Agenda del día</string>
+    <string name="calendar_save_event">Guardar evento</string>
+    <string name="santoral_title">Santoral · México</string>
+    <string name="santoral_search_title">Santoral de México</string>
+    <string name="santoral_search_hint">Buscar santo o festividad (ej. Guadalupe)</string>
+    <string name="santoral_remind_action">Recordar</string>
+    <string name="santoral_empty_search">No se encontraron santos con ese nombre.</string>
+    <string name="santoral_major_header">Festividades destacadas en México</string>
+
+    <!-- Sonidos -->
+    <string name="sounds_title">Sonidos</string>
+    <string name="sounds_subtitle">Melodías de alarma sintetizadas y tonos del sistema</string>
+    <string name="sounds_cat_all">Todos</string>
+    <string name="sounds_cat_gentle">Suaves</string>
+    <string name="sounds_cat_melodic">Melódicos</string>
+    <string name="sounds_cat_energetic">Enérgicos</string>
+    <string name="sounds_cat_system">Sistema</string>
+    <string name="sounds_default_badge">Predeterminado</string>
+    <string name="sounds_set_default">Predeterminar</string>
+    <string name="sounds_use_in_alarm">Crear alarma</string>
+    <string name="sounds_volume">Volumen de alarma</string>
+    <string name="sounds_previewing">Reproduciendo</string>
+    <string name="sounds_system_empty">No se detectaron tonos de alarma adicionales en el dispositivo.</string>
+    <string name="sounds_theme_title">Apariencia</string>
+    <string name="sounds_theme_dark">Nocturno</string>
+    <string name="sounds_theme_light">Marfil</string>
+    <string name="sounds_theme_system">Sistema</string>
+    <string name="sounds_format_24h">Formato 24 horas</string>
+
+    <!-- Comunes -->
     <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Cerrar</string>
     <string name="action_delete">Eliminar</string>
-    <string name="action_edit">Editar</string>
-    <string name="action_apply">Aplicar</string>
-    <string name="action_apply_theme">Aplicar tema</string>
-    <string name="action_customize">Personalizar</string>
     <string name="action_save">Guardar</string>
-    <string name="action_reset">Restablecer</string>
-    <string name="action_favorite_add">Añadir a favoritos</string>
-    <string name="action_favorite_remove">Quitar de favoritos</string>
-    <string name="action_fullscreen">Vista completa</string>
-    <string name="action_exit_fullscreen">Salir de vista completa</string>
-    <string name="action_pick_photo">Tu foto</string>
+    <string name="action_done">Listo</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="cd_dawn_banner">Horizonte nocturno iluminado por el amanecer ámbar</string>
+    <string name="cd_sound_banner">Ondas acústicas doradas sobre fondo oscuro</string>
+    <string name="cd_empty_alarms">Reloj despertador minimalista de latón y obsidiana</string>
+    <string name="cd_play_sound">Escuchar sonido</string>
+    <string name="cd_stop_sound">Detener sonido</string>
+    <string name="cd_add_alarm">Crear alarma</string>
+    <string name="cd_add_event">Crear evento</string>
+    <string name="cd_prev_month">Mes anterior</string>
+    <string name="cd_next_month">Mes siguiente</string>
+    <string name="cd_delete_city">Quitar ciudad</string>
+    <string name="cd_close_sheet">Cerrar panel</string>
 
-    <!-- Pantalla Temas (Explorar) -->
-    <string name="explore_tagline">Estudio de temas</string>
-    <string name="explore_active_badge">Activo</string>
-    <string name="explore_hero_hint">Toca o desliza para interactuar</string>
-    <string name="explore_customize">Personalizar</string>
-    <string name="explore_apply">Aplicar</string>
-    <string name="explore_featured_label">TEMA DESTACADO</string>
-    <string name="explore_collection_title">Colección curada</string>
-    <string name="explore_create_banner_title">Crea tu propio tema</string>
-    <string name="explore_create_banner_desc">Combina tu foto, colores, iconos, reloj y tipografía en segundos.</string>
-    <string name="explore_scenes_title">Escenas interactivas</string>
+    <!-- Mesa de noche -->
+    <string name="nightstand_open">Mesa de noche</string>
+    <string name="nightstand_exit">Salir</string>
+    <string name="nightstand_brightness">Brillo</string>
+    <string name="nightstand_hint">Toca la pantalla para mostrar u ocultar controles</string>
+    <string name="nightstand_no_alarm">Sin alarma próxima</string>
 
-    <!-- Categorías de temas -->
-    <string name="theme_cat_all">Todos</string>
-    <string name="theme_cat_dark">Oscuro</string>
-    <string name="theme_cat_light">Claro</string>
-    <string name="theme_cat_vibrant">Vibrante</string>
-    <string name="theme_cat_minimal">Minimal</string>
-    <string name="theme_cat_editorial">Editorial</string>
+    <!-- Sueño y ciclos -->
+    <string name="sleep_title">Sueño y ciclos</string>
+    <string name="sleep_subtitle">Calcula ciclos de 90 min (+15 min para conciliar)</string>
+    <string name="sleep_card_cta">Calcular ciclos</string>
+    <string name="sleep_mode_now">Duermo ahora</string>
+    <string name="sleep_mode_wake">Hora de despertar</string>
+    <string name="sleep_cycles_count">%1$d ciclos · %2$s</string>
+    <string name="sleep_optimal_badge">Óptimo</string>
+    <string name="sleep_create_alarm">Crear alarma</string>
+    <string name="sleep_bedtime_reminder">Recordar dormir</string>
+    <string name="sleep_next_alarm_duration">Si duermes ahora: %1$s</string>
+    <string name="sleep_wake_target_label">Quiero despertar a las</string>
 
-    <!-- Categorías de fondos -->
-    <string name="category_all">Todos</string>
-    <string name="category_fluid">Fluido</string>
-    <string name="category_cosmic">Cósmico</string>
-    <string name="category_geometric">Geométrico</string>
-    <string name="category_nature">Naturaleza</string>
-    <string name="wall_filter_all">Todos</string>
-    <string name="wall_filter_art">Arte HD</string>
-    <string name="wall_filter_live">En vivo</string>
+    <!-- Retos de despertar -->
+    <string name="challenge_title">Reto para apagar</string>
+    <string name="challenge_math_header">Resuelve para despertar (%1$d/%2$d)</string>
+    <string name="challenge_math_hint">Respuesta</string>
+    <string name="challenge_math_check">Verificar</string>
+    <string name="challenge_math_error">Intenta de nuevo</string>
+    <string name="challenge_memory_header">Repite la secuencia</string>
+    <string name="challenge_memory_watch">Observa los destellos…</string>
+    <string name="challenge_memory_your_turn">Tu turno (%1$d/%2$d)</string>
+    <string name="challenge_memory_error">Casi — mira otra vez</string>
+    <string name="challenge_badge_math">Reto: Matemática</string>
+    <string name="challenge_badge_memory">Reto: Memoria</string>
 
-    <!-- Fondos de Arte HD -->
-    <string name="art_prism_title">Cristal Prismático</string>
-    <string name="art_prism_desc">Cintas de vidrio líquido iridiscente sobre obsidiana profunda.</string>
-    <string name="art_dune_title">Dunas Terracota</string>
-    <string name="art_dune_desc">Relieves de arena esculpidos al crepúsculo en tonos cálidos.</string>
-    <string name="art_botanical_title">Botánica Clara</string>
-    <string name="art_botanical_desc">Sombras de olivo sobre muro de yeso iluminado por la mañana.</string>
-    <string name="art_kyoto_title">Niebla Kioto</string>
-    <string name="art_kyoto_desc">Montañas índigo envueltas en bruma con horizonte ámbar.</string>
-    <string name="art_sakura_title">Perla Sakura</string>
-    <string name="art_sakura_desc">Esferas de cuarzo rosa y lavanda flotando sobre niebla perlada.</string>
+    <!-- Duplicar alarma -->
+    <string name="alarms_duplicate">Duplicar</string>
 
-    <!-- Temas Curados -->
-    <string name="theme_prism_name">Prism Obsidian</string>
-    <string name="theme_prism_desc">Vidrio iridiscente, iconos de cristal y acentos cian eléctricos.</string>
-    <string name="theme_dune_name">Duna Terracota</string>
-    <string name="theme_dune_desc">Estética cálida editorial con tipografía serif y sombras suaves.</string>
-    <string name="theme_botanical_name">Alabastro Olivo</string>
-    <string name="theme_botanical_desc">Tema claro sereno inspirado en luz natural y lino artesanal.</string>
-    <string name="theme_kyoto_name">Kioto Índigo</string>
-    <string name="theme_kyoto_desc">Calma nocturna japonesa con reflejos ámbar y bordes sutiles.</string>
-    <string name="theme_sakura_name">Perla Sakura</string>
-    <string name="theme_sakura_desc">Paleta pastel luminosa con cápsulas suaves y reloj editorial.</string>
-    <string name="theme_aurora_name">Aurora Viva</string>
-    <string name="theme_aurora_desc">Fondo animado polar interactivo con brillo esmeralda y violeta.</string>
-    <string name="theme_cyber_name">Pulso Cuántico</string>
-    <string name="theme_cyber_desc">Red geométrica en movimiento, tipografía mono y neón cian.</string>
-    <string name="theme_ember_name">Brasa Solar</string>
-    <string name="theme_ember_desc">Lluvia de fuego en vivo con acentos coral y oro cálido.</string>
+    <!-- Ambiente para dormir -->
+    <string name="ambient_section_title">Ambiente para dormir</string>
+    <string name="ambient_section_subtitle">Paisajes sonoros continuos con apagado automático</string>
+    <string name="ambient_sleep_timer">Apagado automático</string>
+    <string name="ambient_playing_badge">Ambiente activo</string>
+    <string name="ambient_remaining">Se apaga en %1$s</string>
+    <string name="ambient_stop">Detener ambiente</string>
 
-    <!-- Escenas en vivo -->
-    <string name="scene_aurora_name">Aurora Boreal</string>
-    <string name="scene_aurora_desc">Cortinas de luz polar ondulando bajo un cielo estrellado.</string>
-    <string name="scene_nebula_name">Nebulosa Viva</string>
-    <string name="scene_nebula_desc">Nubes cósmicas en expansión con anillos de energía.</string>
-    <string name="scene_liquid_name">Flujo Líquido</string>
-    <string name="scene_liquid_desc">Esferas orgánicas luminosas que reaccionan al tacto.</string>
-    <string name="scene_silk_name">Olas de Seda</string>
-    <string name="scene_silk_desc">Cintas armónicas translúcidas con brillos entrelazados.</string>
-    <string name="scene_quantum_name">Red Cuántica</string>
-    <string name="scene_quantum_desc">Constelación conectada por filamentos de energía viva.</string>
-    <string name="scene_ember_name">Lluvia de Fuego</string>
-    <string name="scene_ember_desc">Brasas flotantes y destellos bokeh con calor ascendente.</string>
-    <string name="scene_neon_name">Tormenta Neón</string>
-    <string name="scene_neon_desc">Líneas prismáticas cayendo en profundidad tridimensional.</string>
-    <string name="scene_prism_name">Túnel Prismático</string>
-    <string name="scene_prism_desc">Anillos geométricos girando hacia el infinito luminoso.</string>
-
-    <!-- Paletas -->
-    <string name="palette_aurora">Aurora</string>
-    <string name="palette_cyber">Ciberpunk</string>
-    <string name="palette_sunset">Atardecer</string>
-    <string name="palette_ocean">Océano</string>
-    <string name="palette_emerald">Esmeralda</string>
-    <string name="palette_plasma">Plasma</string>
-    <string name="palette_sakura">Sakura</string>
-    <string name="palette_obsidian">Oro Negro</string>
-    <string name="palette_terracotta">Terracota</string>
-    <string name="palette_olive">Olivo</string>
-    <string name="palette_indigo">Índigo</string>
-    <string name="palette_rose_pearl">Perla Rosa</string>
-
-    <!-- Estilos de iconos -->
-    <string name="icon_squircle">Squircle</string>
-    <string name="icon_glass">Cristal</string>
-    <string name="icon_outline">Contorno</string>
-    <string name="icon_pill">Suave</string>
-    <string name="icon_material">Material</string>
-    <string name="icon_mono">Mono</string>
-
-    <!-- Estilos de esquinas -->
-    <string name="corner_rounded">Redondo</string>
-    <string name="corner_modern">Moderno</string>
-    <string name="corner_sharp">Angular</string>
-    <string name="corner_capsule">Cápsula</string>
-
-    <!-- Tipografías -->
-    <string name="font_geometric">Geométrica</string>
-    <string name="font_editorial">Editorial</string>
-    <string name="font_technical">Mono</string>
-
-    <!-- Estilos de reloj -->
-    <string name="clock_bold">Apilado</string>
-    <string name="clock_minimal">Limpio</string>
-    <string name="clock_serif">Clásico</string>
-    <string name="clock_mono">Técnico</string>
-
-    <!-- Vista previa del teléfono -->
-    <string name="preview_home">Inicio</string>
-    <string name="preview_lock">Bloqueo</string>
-    <string name="preview_ui">Interfaz</string>
-    <string name="preview_search_hint">Buscar en el teléfono</string>
-    <string name="preview_weather_city">Madrid · Soleado</string>
-    <string name="preview_notif_title">Aether Temas</string>
-    <string name="preview_notif_body">Tu nuevo estilo visual está listo</string>
-    <string name="preview_ui_sample_title">Componentes del sistema</string>
-    <string name="preview_ui_sample_btn">Acción</string>
-    <string name="preview_ui_sample_chip">Activo</string>
-    <string name="preview_ui_sample_toggle">Modo foco</string>
-
-    <!-- Nombres de apps en vista previa -->
-    <string name="mock_app_camera">Cámara</string>
-    <string name="mock_app_gallery">Galería</string>
-    <string name="mock_app_music">Música</string>
-    <string name="mock_app_weather">Clima</string>
-    <string name="mock_app_notes">Notas</string>
-    <string name="mock_app_calendar">Agenda</string>
-    <string name="mock_app_maps">Mapas</string>
-    <string name="mock_app_settings">Ajustes</string>
-
-    <!-- Detalle de tema -->
-    <string name="detail_palette_title">Paleta de color</string>
-    <string name="detail_specs_title">Especificaciones del pack</string>
-    <string name="detail_spec_mode">Modo</string>
-    <string name="detail_spec_dark">Oscuro</string>
-    <string name="detail_spec_light">Claro</string>
-    <string name="detail_spec_icons">Iconos</string>
-    <string name="detail_spec_font">Tipografía</string>
-    <string name="detail_spec_clock">Reloj</string>
-    <string name="detail_spec_corners">Bordes</string>
-    <string name="detail_spec_wallpaper">Fondo</string>
-    <string name="detail_wall_live">Animado en vivo</string>
-    <string name="detail_wall_hd">Arte HD</string>
-    <string name="detail_wall_photo">Foto propia</string>
-
-    <!-- Hoja de aplicación -->
-    <string name="apply_sheet_title">Aplicar tema</string>
-    <string name="apply_sheet_subtitle">Elige dónde deseas aplicar este estilo visual.</string>
-    <string name="apply_option_app_only">Solo interfaz de Aether</string>
-    <string name="apply_option_app_only_desc">Cambia colores, tipografía y bordes al instante.</string>
-    <string name="apply_option_both">Inicio y bloqueo</string>
-    <string name="apply_option_both_desc">Aplica el tema y establece el fondo en ambas pantallas.</string>
-    <string name="apply_option_home">Pantalla de inicio</string>
-    <string name="apply_option_home_desc">Aplica el tema y cambia el fondo de inicio.</string>
-    <string name="apply_option_lock">Pantalla de bloqueo</string>
-    <string name="apply_option_lock_desc">Aplica el tema y cambia el fondo de bloqueo.</string>
-    <string name="apply_option_live">Configurar fondo en vivo</string>
-    <string name="apply_option_live_desc">Abre el selector del sistema para activar Aether Live.</string>
-
-    <!-- Estudio -->
-    <string name="studio_tab_wallpaper">Fondo</string>
-    <string name="studio_tab_colors">Color</string>
-    <string name="studio_tab_icons">Iconos</string>
-    <string name="studio_tab_style">Estilo</string>
-    <string name="studio_tab_effects">Efectos</string>
-    <string name="studio_source_art">Arte HD</string>
-    <string name="studio_source_live">Animado</string>
-    <string name="studio_source_photo">Galería</string>
-    <string name="studio_polarity_label">Polaridad de interfaz</string>
-    <string name="studio_polarity_dark">Oscuro</string>
-    <string name="studio_polarity_light">Claro</string>
-    <string name="studio_icon_style_label">Estilo de iconos</string>
-    <string name="studio_corner_style_label">Forma de esquinas</string>
-    <string name="studio_font_style_label">Tipografía</string>
-    <string name="studio_clock_style_label">Reloj de bloqueo</string>
-    <string name="studio_speed_label">Velocidad</string>
-    <string name="studio_intensity_label">Intensidad</string>
-    <string name="studio_glow_label">Resplandor</string>
-    <string name="studio_touch_label">Reacción táctil</string>
-    <string name="studio_touch_desc">Ondas y chispas al tocar o deslizar</string>
-    <string name="studio_parallax_label">Paralaje de inclinación</string>
-    <string name="studio_parallax_desc">Profundidad 3D al mover el dispositivo</string>
-    <string name="studio_vignette_label">Viñeta atmosférica</string>
-    <string name="studio_vignette_desc">Sombras suaves en bordes para mayor contraste</string>
-    <string name="studio_particles_label">Estelas y destellos</string>
-    <string name="studio_particles_desc">Partículas flotantes y brillo extra</string>
-    <string name="studio_apply_wallpaper">Aplicar tema</string>
-    <string name="studio_save_preset">Guardar</string>
-    <string name="studio_reset">Restablecer</string>
-    <string name="studio_fullscreen">Vista completa</string>
-    <string name="studio_exit_fullscreen">Salir de vista completa</string>
-    <string name="studio_palette_label">Paleta de color</string>
-    <string name="studio_scene_label">Cambiar escena</string>
-    <string name="studio_save_dialog_title">Guardar tema personalizado</string>
-    <string name="studio_save_dialog_hint">Nombre del tema</string>
-    <string name="studio_save_dialog_confirm">Guardar tema</string>
-    <string name="studio_pick_photo_button">Elegir foto de la galería</string>
-    <string name="studio_photo_selected">Foto personalizada cargada</string>
-    <string name="studio_photo_empty">Selecciona una imagen sin permisos extra mediante el selector de Android.</string>
-
-    <!-- Fondos -->
-    <string name="wallpapers_title">Fondos</string>
-    <string name="wallpapers_subtitle">Arte editorial en alta resolución y escenas vivas.</string>
-    <string name="wallpapers_import_title">Usa tu propia foto</string>
-    <string name="wallpapers_import_desc">Aplícala directo o crea un tema completo alrededor de ella.</string>
-    <string name="wallpapers_apply_title">Aplicar fondo</string>
-    <string name="wallpapers_preview_apply">Establecer fondo</string>
-    <string name="wallpapers_use_in_studio">Usar en Estudio</string>
-
-    <!-- Guardados / Favoritos -->
-    <string name="saved_title">Guardados</string>
-    <string name="saved_count_format">%1$d temas</string>
-    <string name="saved_active_title">Tema activo actual</string>
-    <string name="saved_custom_title">Tus temas personalizados</string>
-    <string name="saved_favorites_title">Temas favoritos</string>
-    <string name="saved_empty_title">Tu colección está vacía</string>
-    <string name="saved_empty_desc">Marca temas con corazón o personaliza tu propia combinación en Estudio.</string>
-    <string name="saved_go_studio">Abrir Estudio</string>
-    <string name="saved_go_explore">Explorar temas</string>
-
-    <!-- Mensajes / Snackbars -->
-    <string name="toast_theme_applied">Tema aplicado a Aether</string>
-    <string name="toast_wallpaper_applied">Fondo establecido correctamente</string>
-    <string name="toast_wallpaper_error">No se pudo establecer el fondo en este dispositivo</string>
-    <string name="toast_live_fallback">Ajustes guardados. Selecciona \"Aether Live\" en los fondos de tu dispositivo.</string>
-    <string name="toast_theme_saved">Tema guardado en tu colección</string>
-    <string name="toast_theme_deleted">Tema eliminado</string>
-    <string name="toast_theme_loaded">Tema cargado en Estudio</string>
-    <string name="toast_photo_loaded">Foto importada al Estudio</string>
-    <string name="toast_photo_error">No se pudo leer la imagen seleccionada</string>
-    <string name="toast_fav_added">Añadido a favoritos</string>
-    <string name="toast_fav_removed">Quitado de favoritos</string>
-
-    <!-- Sonidos de interacción y Configuraciones avanzadas -->
-    <string name="settings_title">Ajustes avanzados</string>
-    <string name="settings_content_desc">Abrir ajustes avanzados</string>
-    <string name="settings_section_sound">Sonidos de interacción</string>
-    <string name="settings_sound_enabled">Sonidos activos</string>
-    <string name="settings_sound_enabled_desc">Reproduce efectos al tocar, cambiar o aplicar temas</string>
-    <string name="settings_sound_pack">Estilo de sonido</string>
-    <string name="settings_sound_volume">Volumen de efectos</string>
-    <string name="settings_sound_test">Probar sonido</string>
-    <string name="sound_pack_crystal">Cristal</string>
-    <string name="sound_pack_organic">Orgánico</string>
-    <string name="sound_pack_cyber">Sintético</string>
-    <string name="sound_pack_silent">Silencio</string>
-    <string name="settings_section_haptics">Respuesta táctil</string>
-    <string name="settings_haptics_enabled">Vibración háptica</string>
-    <string name="settings_haptics_desc">Pulso sutil al interactuar con controles</string>
-    <string name="settings_section_performance">Rendimiento y fondos</string>
-    <string name="settings_fps_label">Fluidez de fondos vivos</string>
-    <string name="settings_fps_30">30 FPS (Ahorro)</string>
-    <string name="settings_fps_60">60 FPS (Ultra fluido)</string>
-    <string name="settings_parallax_sens">Sensibilidad de paralaje</string>
-    <string name="settings_animations">Animaciones y transiciones</string>
-    <string name="settings_animations_desc">Desactiva para reducir movimiento y ahorrar batería</string>
-    <string name="settings_section_display">Visualización y accesibilidad</string>
-    <string name="settings_follow_system">Seguir modo oscuro del sistema</string>
-    <string name="settings_follow_system_desc">Adapta automáticamente claro/oscuro según Android</string>
-    <string name="settings_clock_24h">Reloj en formato 24 h</string>
-    <string name="settings_clock_24h_desc">Muestra 14:30 en lugar de 02:30 PM en vistas previas</string>
-    <string name="settings_high_contrast">Bordes de alto contraste</string>
-    <string name="settings_high_contrast_desc">Refuerza el contorno de tarjetas y botones</string>
-    <string name="settings_section_data">Gestión de datos y tema</string>
-    <string name="settings_share_theme">Compartir paleta activa</string>
-    <string name="settings_share_theme_desc">Envía los colores hex, iconos y tipografía actual</string>
-    <string name="settings_reset_theme">Restablecer tema inicial</string>
-    <string name="settings_reset_theme_desc">Vuelve al tema Prism Obsidian predeterminado</string>
-    <string name="settings_reset_settings">Restaurar ajustes avanzados</string>
-    <string name="settings_reset_settings_desc">Vuelve a los valores recomendados de sonido y fluidez</string>
-    <string name="settings_clear_custom">Borrar temas guardados</string>
-    <string name="settings_clear_custom_desc">Elimina tus creaciones personalizadas locales</string>
-    <string name="settings_clear_dialog_title">¿Borrar temas guardados?</string>
-    <string name="settings_clear_dialog_desc">Se eliminarán todos tus temas personalizados de este dispositivo. Esta acción no se puede deshacer.</string>
-    <string name="toast_settings_reset">Ajustes avanzados restaurados</string>
-    <string name="toast_custom_cleared">Temas personalizados eliminados</string>
+    <!-- Temporizador personalizado y Pomodoro -->
+    <string name="timer_pomodoro_25">Pomodoro 25/5</string>
+    <string name="timer_pomodoro_45">Enfoque 45/10</string>
+    <string name="timer_phase_focus">Enfoque · Ciclo %1$d</string>
+    <string name="timer_phase_break">Descanso · Ciclo %1$d</string>
+    <string name="timer_custom_adjust">Ajuste rápido</string>
+    <string name="timer_mode_simple">Simple</string>
+    <string name="timer_mode_pomodoro">Pomodoro</string>
 </resources>

@@ -1,0 +1,108 @@
+{
+  "entities": {
+    "SavedTheme": {
+      "title": "SavedTheme",
+      "description": "Custom Android theme created or saved by the signed-in user.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "paletteId": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "darkMode": { "type": "boolean" },
+        "iconStyle": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "iconPackId": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "cornerStyle": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "fontStyle": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "clockStyle": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "wallpaperSource": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "artWallpaperId": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "sceneId": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "speed": { "type": "number", "minimum": 0.2, "maximum": 2.5 },
+        "intensity": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "glow": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "touchEnabled": { "type": "boolean" },
+        "parallaxEnabled": { "type": "boolean" },
+        "vignetteEnabled": { "type": "boolean" },
+        "particlesEnabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "name",
+        "paletteId",
+        "darkMode",
+        "iconStyle",
+        "iconPackId",
+        "cornerStyle",
+        "fontStyle",
+        "clockStyle",
+        "wallpaperSource",
+        "artWallpaperId",
+        "sceneId",
+        "speed",
+        "intensity",
+        "glow",
+        "touchEnabled",
+        "parallaxEnabled",
+        "vignetteEnabled",
+        "particlesEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FavoriteTheme": {
+      "title": "FavoriteTheme",
+      "description": "Curated theme ID bookmarked as favorite by the user.",
+      "type": "object",
+      "properties": {
+        "themeId": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["themeId", "createdAt"]
+    },
+    "UserSettings": {
+      "title": "UserSettings",
+      "description": "User advanced app settings including interaction sound pack, haptics, and display options.",
+      "type": "object",
+      "properties": {
+        "soundEnabled": { "type": "boolean" },
+        "soundPack": { "type": "string", "enum": ["CRYSTAL", "ORGANIC", "CYBER", "SILENT"] },
+        "soundVolume": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "hapticsEnabled": { "type": "boolean" },
+        "animationsEnabled": { "type": "boolean" },
+        "liveFpsCap": { "type": "integer", "enum": [30, 60] },
+        "parallaxSensitivity": { "type": "number", "minimum": 0.3, "maximum": 2.0 },
+        "followSystemDark": { "type": "boolean" },
+        "clock24Hour": { "type": "boolean" },
+        "highContrastBorders": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "soundEnabled",
+        "soundPack",
+        "soundVolume",
+        "hapticsEnabled",
+        "animationsEnabled",
+        "liveFpsCap",
+        "parallaxSensitivity",
+        "followSystemDark",
+        "clock24Hour",
+        "highContrastBorders",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/themes/{themeId}": {
+      "schema": { "$ref": "#/entities/SavedTheme" },
+      "description": "User-owned custom and AI-generated Android themes."
+    },
+    "/users/{userId}/favorites/{themeId}": {
+      "schema": { "$ref": "#/entities/FavoriteTheme" },
+      "description": "User-owned favorite curated theme references."
+    },
+    "/users/{userId}/settings/preferences": {
+      "schema": { "$ref": "#/entities/UserSettings" },
+      "description": "User-owned interaction sound and advanced settings."
+    }
+  }
+}

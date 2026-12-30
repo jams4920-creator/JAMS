@@ -1,6 +1,6 @@
 {
-  "name": "Aether",
-  "description": "Estudio de temas para Android con packs completos, iconos personalizables, relojes, tipografías, fondos animados y arte en alta resolución.",
+  "name": "Alba Reloj",
+  "description": "Reloj analógico y digital, relojes mundiales, calendario con recordatorios, alarmas reales y biblioteca de sonidos de alarma sintetizados y del sistema.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

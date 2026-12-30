@@ -7,7 +7,12 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import com.example.R
-import com.example.model.FontStyle
+
+val PlayfairDisplayFamily = FontFamily(
+    Font(R.font.playfair_display, FontWeight.Normal),
+    Font(R.font.playfair_display, FontWeight.SemiBold),
+    Font(R.font.playfair_display, FontWeight.Bold)
+)
 
 val SpaceGroteskFamily = FontFamily(
     Font(R.font.space_grotesk, FontWeight.Normal),
@@ -16,18 +21,11 @@ val SpaceGroteskFamily = FontFamily(
     Font(R.font.space_grotesk, FontWeight.Bold)
 )
 
-val PlusJakartaFamily = FontFamily(
+val PlusJakartaSansFamily = FontFamily(
     Font(R.font.plus_jakarta_sans, FontWeight.Normal),
     Font(R.font.plus_jakarta_sans, FontWeight.Medium),
     Font(R.font.plus_jakarta_sans, FontWeight.SemiBold),
     Font(R.font.plus_jakarta_sans, FontWeight.Bold)
-)
-
-val PlayfairDisplayFamily = FontFamily(
-    Font(R.font.playfair_display, FontWeight.Normal),
-    Font(R.font.playfair_display, FontWeight.Medium),
-    Font(R.font.playfair_display, FontWeight.SemiBold),
-    Font(R.font.playfair_display, FontWeight.Bold)
 )
 
 val JetBrainsMonoFamily = FontFamily(
@@ -37,104 +35,89 @@ val JetBrainsMonoFamily = FontFamily(
     Font(R.font.jetbrains_mono, FontWeight.Bold)
 )
 
-fun displayFontFor(style: FontStyle): FontFamily = when (style) {
-    FontStyle.GEOMETRIC -> SpaceGroteskFamily
-    FontStyle.EDITORIAL -> PlayfairDisplayFamily
-    FontStyle.TECHNICAL -> JetBrainsMonoFamily
-}
-
-fun bodyFontFor(style: FontStyle): FontFamily = when (style) {
-    FontStyle.GEOMETRIC -> PlusJakartaFamily
-    FontStyle.EDITORIAL -> PlusJakartaFamily
-    FontStyle.TECHNICAL -> JetBrainsMonoFamily
-}
-
-fun buildAppTypography(style: FontStyle = FontStyle.GEOMETRIC): Typography {
-    val display = displayFontFor(style)
-    val body = bodyFontFor(style)
-    val tight = if (style == FontStyle.TECHNICAL) (-0.8).sp else (-0.4).sp
-    return Typography(
-        displaySmall = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.Bold,
-            fontSize = if (style == FontStyle.TECHNICAL) 26.sp else 30.sp,
-            lineHeight = 36.sp,
-            letterSpacing = tight
-        ),
-        headlineMedium = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.Bold,
-            fontSize = if (style == FontStyle.TECHNICAL) 21.sp else 24.sp,
-            lineHeight = 30.sp,
-            letterSpacing = tight
-        ),
-        headlineSmall = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = if (style == FontStyle.TECHNICAL) 18.sp else 20.sp,
-            lineHeight = 26.sp,
-            letterSpacing = (-0.2).sp
-        ),
-        titleLarge = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = if (style == FontStyle.TECHNICAL) 16.sp else 18.sp,
-            lineHeight = 24.sp
-        ),
-        titleMedium = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = if (style == FontStyle.TECHNICAL) 13.5.sp else 15.sp,
-            lineHeight = 21.sp,
-            letterSpacing = 0.1.sp
-        ),
-        titleSmall = TextStyle(
-            fontFamily = body,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = if (style == FontStyle.TECHNICAL) 12.sp else 13.sp,
-            lineHeight = 18.sp,
-            letterSpacing = 0.1.sp
-        ),
-        bodyLarge = TextStyle(
-            fontFamily = body,
-            fontWeight = FontWeight.Normal,
-            fontSize = if (style == FontStyle.TECHNICAL) 13.5.sp else 15.sp,
-            lineHeight = 22.sp
-        ),
-        bodyMedium = TextStyle(
-            fontFamily = body,
-            fontWeight = FontWeight.Normal,
-            fontSize = if (style == FontStyle.TECHNICAL) 12.sp else 13.sp,
-            lineHeight = 19.sp
-        ),
-        bodySmall = TextStyle(
-            fontFamily = body,
-            fontWeight = FontWeight.Normal,
-            fontSize = 11.sp,
-            lineHeight = 15.sp
-        ),
-        labelLarge = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = if (style == FontStyle.TECHNICAL) 12.5.sp else 14.sp,
-            lineHeight = 18.sp,
-            letterSpacing = 0.2.sp
-        ),
-        labelMedium = TextStyle(
-            fontFamily = body,
-            fontWeight = FontWeight.Medium,
-            fontSize = 12.sp,
-            lineHeight = 16.sp,
-            letterSpacing = 0.2.sp
-        ),
-        labelSmall = TextStyle(
-            fontFamily = display,
-            fontWeight = FontWeight.SemiBold,
-            fontSize = 10.sp,
-            lineHeight = 14.sp,
-            letterSpacing = 0.6.sp
-        )
+val AlbaTypography = Typography(
+    displayLarge = TextStyle(
+        fontFamily = JetBrainsMonoFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 54.sp,
+        lineHeight = 60.sp,
+        letterSpacing = (-1.5).sp
+    ),
+    displayMedium = TextStyle(
+        fontFamily = PlayfairDisplayFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 36.sp,
+        lineHeight = 42.sp,
+        letterSpacing = (-0.5).sp
+    ),
+    headlineLarge = TextStyle(
+        fontFamily = SpaceGroteskFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 28.sp,
+        lineHeight = 34.sp,
+        letterSpacing = (-0.4).sp
+    ),
+    headlineMedium = TextStyle(
+        fontFamily = SpaceGroteskFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = (-0.2).sp
+    ),
+    titleLarge = TextStyle(
+        fontFamily = SpaceGroteskFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 19.sp,
+        lineHeight = 25.sp
+    ),
+    titleMedium = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 16.sp,
+        lineHeight = 22.sp
+    ),
+    titleSmall = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 14.sp,
+        lineHeight = 20.sp
+    ),
+    bodyLarge = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 15.sp,
+        lineHeight = 22.sp
+    ),
+    bodyMedium = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 13.sp,
+        lineHeight = 19.sp
+    ),
+    bodySmall = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 12.sp,
+        lineHeight = 16.sp
+    ),
+    labelLarge = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 14.sp,
+        lineHeight = 18.sp
+    ),
+    labelMedium = TextStyle(
+        fontFamily = PlusJakartaSansFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 12.sp,
+        lineHeight = 16.sp,
+        letterSpacing = 0.3.sp
+    ),
+    labelSmall = TextStyle(
+        fontFamily = JetBrainsMonoFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        lineHeight = 14.sp,
+        letterSpacing = 0.4.sp
     )
-}
-
-val AppTypography = buildAppTypography(FontStyle.GEOMETRIC)
+)
